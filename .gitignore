@@ -140,7 +140,6 @@ dmypy.json
 cython_debug/
 
 # IDEs and editors
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -152,3 +151,5 @@ cython_debug/
 .DS_Store
 Thumbs.db
 
+config.bat
+node_modules
