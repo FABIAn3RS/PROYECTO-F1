@@ -12,6 +12,8 @@ from app.modules.acceso import router as acceso_router
 from app.modules.admin import router as admin_router
 from app.modules.predicciones import router as predicciones_router
 
+import utils.transport
+import utils.session
 app = FastAPI(
     title="Pronósticos Deportivos F1 - API",
     description="API de gestión de usuarios, calendario, predicciones, resultados y accesos",
